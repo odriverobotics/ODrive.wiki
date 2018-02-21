@@ -1,7 +1,5 @@
 # Known and Supported Encoders
 
-One of the benefits of an open ecosystem is that members of the community are free to experiment.  
-
 Encoder|Manufacturer|Output|Index|Max CPR|Max RPM|Voltage|Supported|Datasheet
 :--|:--|:--|:-:|:-:|:-:|:-:|:--|:--
 AMT102|CUI|Quadrature|Yes|8192|-|5V|Yes|-

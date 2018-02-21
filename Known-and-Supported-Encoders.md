@@ -1,5 +1,3 @@
-# Known and Supported Encoders
-
 Encoder|Manufacturer|Output|Index|Max CPR|Max RPM|Voltage|Supported|Price|Link|Datasheet
 :--|:--|:--|:-:|:-:|:-:|:-:|:--|:--|:--|:--
 AMT102|CUI|Quadrature|Yes|8192|-|5V|Yes|-

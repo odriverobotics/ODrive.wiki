@@ -1,4 +1,4 @@
-#Known and Supported Encoders
+# Known and Supported Encoders
 
 One of the benefits of an open ecosystem is that members of the community are free to experiment.  
 

@@ -37,7 +37,7 @@ Welcome to the ODrive wiki!
 - Check that you encoder is connected correctly and that the encoder is plugged into the same channel as the motor that you are using.
 - Check that the encoder is coupled to your motor shaft correctly. Remember that grub screws can work them selves lose with time.
 - Check that you have the correct `encoder_cpr` set for your motor (M0 or M1) in [low_level.c.](https://github.com/madcowswe/ODrive/blob/master/Firmware/MotorControl/low_level.c). Remember that the counts per rotation is 4x the pulses per rotation for a quadrature encoder.
-- If you encoder has a configurable counts/rotation (such as the CUI series) check that the encoder output matches that listed in `encoder_cpr` set for your motor in [low_level.c.](https://github.com/madcowswe/ODrive/blob/master/Firmware/MotorControl/low_level.c)
+- If you encoder has a configurable counts/rotation (such as the CUI series) check that the encoder output matches that listed in `encoder_cpr` set for your motor in [low_level.c.](https://github.com/madcowswe/ODrive/blob/master/Firmware/MotorControl/low_level.c).
 
 ### Motor continuously rotates at a slow speed in one direction on startup without stopping.
 - Check `use_index` is set to false in [low_level.c.](https://github.com/madcowswe/ODrive/blob/master/Firmware/MotorControl/low_level.c) or that you are using an encoder with an index pulse and have followed the correct [encoder calibration](https://github.com/madcowswe/ODrive/blob/master/Firmware/README.md#encoder-calibration).

@@ -54,7 +54,7 @@ Welcome to the ODrive wiki!
 ### Motor vibrates when stationary or makes constant noise
 - Likely due to incorrect gains, specifically `vel_gain` in [low_level.c](https://github.com/madcowswe/ODrive/blob/master/Firmware/MotorControl/low_level.c) is set too high. Try following the [tuning procedure](https://github.com/madcowswe/ODrive/blob/master/Firmware/README.md#tuning-parameters).
 - Check encoder shaft connection. Grub screws may vibrate lose with time. If using a CUI shaft encoder try remounting the plastic retaining ring and confirm that it is not coming into contact with the encoder housing. Also confirm that the encoder is securely mounted.
-- If you are using a high resolution encoder (>4000 counts/rotation) then encoder_pll_bandwidth in [low_level.c](https://github.com/madcowswe/ODrive/blob/master/Firmware/MotorControl/low_level.c can be increased from its default of 1000 to a larger value such as 3000 to help reduce vibration.
+- If you are using a high resolution encoder (>4000 counts/rotation) then encoder_pll_bandwidth in [low_level.c](https://github.com/madcowswe/ODrive/blob/master/Firmware/MotorControl/low_level.c) can be increased from its default of 1000 to a larger value such as 3000 to help reduce vibration.
 - If you connect your motor to an object with a large moment of inertia (such as a flywheel) this will help reduce vibrations at high gians. However, make sure that all connections are ridged. Cheap shaft couplers or belts under low tension can introduce enough flex into a system that the motor may still vibrate independently.
 
 ### Motor overshoots target position or oscillates back and forth
@@ -67,7 +67,7 @@ Welcome to the ODrive wiki!
 ## Communication
 
 ## **Windows users**: Python Window closes immediately upon opening.
-- Instead of double clicking the icon, open it using Ipython. The most fool proof way to do this is to install [Anaconda 3.6](https://www.anaconda.com/downloads) which installs all the required dependencies, open Ipython from the start menu (Anaconda3 -> Ipython), change directories to the location of ODrive\tools (eg. `cd C:\ODrive\tools') and then enter `run explore_odrive.py`.
+- Instead of double clicking the icon, open it using Ipython. The most fool proof way to do this is to install [Anaconda 3.6](https://www.anaconda.com/downloads) which installs all the required dependencies, open Ipython from the start menu (Anaconda3 -> Ipython), change directories to the location of ODrive\tools (eg. `cd C:\ODrive\tools`) and then enter `run explore_odrive.py`.
 
 ### Failure to connect to Odrive over USB
 - Try connecting directly to your PC without the use of USB hub.

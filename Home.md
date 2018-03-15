@@ -61,6 +61,9 @@ Welcome to the ODrive wiki!
 - Likely due to incorrect gains for a given motor current limit. Specifically `pos_gain` in [low_level.c](https://github.com/madcowswe/ODrive/blob/master/Firmware/MotorControl/low_level.c) is set too high. Try following the [tuning procedure](https://github.com/madcowswe/ODrive/blob/master/Firmware/README.md#tuning-parameters).
 - Increase the current limit of your motor for more torque.
 
+### Motor slowly starts to increase in speed
+- Encoder has likely slipped. This may occur when your motor makes a hard stop or violently vibrates causing something to come lose. Power the board off and on again so that it undertakes a new calibration. If you are using an index signal you will need to [reconfigure `encoder_offset`](https://github.com/madcowswe/ODrive/blob/master/Firmware/README.md#encoder-with-index-signal).
+
 ###  Motor cuts off or spins uncontrollably at high rotational speeds (ie: > 5000 RPM)
 - You may be approaching the limit of your encoder. The 2400 count/rotation encoders included with odrive are realistically limited to around 5000 RPM. Exceeding this speed causes the odrive to loose track of position. This can only be fixed by using an alternative encoder or gearing down the output of your motor onto your encoder so that it still sees < 5000RPM at full speed. If using the gearing options be sure to change your counts/rotation accordingly.
 

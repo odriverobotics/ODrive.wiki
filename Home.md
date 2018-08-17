@@ -1,3 +1,9 @@
+# OUT OF DATE
+
+This wiki page is out of date, the relevant content needs to be moved to the [new documentation](https://docs.odriverobotics.com).
+
+---
+
 Welcome to the ODrive wiki!
 
 * The Odrive github readme is found [here.](https://github.com/madcowswe/ODrive)
